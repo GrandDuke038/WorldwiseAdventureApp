@@ -1,0 +1,53 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2026-05-26T07:08:56.314Z",
+      "notes": "Great",
+      "position": {
+        "lat": "38.705914198263905",
+        "lng": "-9.13667678833008"
+      },
+      "id": "g3vvYBd5pFI"
+    },
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-26T13:37:18.577Z",
+      "notes": "test",
+      "position": {
+        "lat": "40.013687175890425",
+        "lng": "0.0020599365234375004"
+      },
+      "id": "LbRJUL4Z8rc"
+    },
+    {
+      "cityName": "Nakuru",
+      "country": "Kenya",
+      "emoji": "🇰🇪",
+      "date": "2026-05-27T10:23:44.554Z",
+      "notes": "Fine",
+      "position": {
+        "lat": "-0.2909374317997725",
+        "lng": "36.08271878892016"
+      },
+      "id": "PaCYXLrPI28"
+    },
+    {
+      "cityName": "Eldama Ravine",
+      "country": "Kenya",
+      "emoji": "🇰🇪",
+      "date": "2026-05-27T10:26:40.003Z",
+      "notes": "bb",
+      "position": {
+        "lat": "-0.17025522069443277",
+        "lng": "35.77150844817885"
+      },
+      "id": "GpzTojqKWiQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
